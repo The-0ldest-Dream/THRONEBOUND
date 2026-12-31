@@ -1,0 +1,8 @@
+{
+  "name": "electron-builder-squirrel-windows",
+  "version": "0.0.0-thronebound-stub",
+  "description": "Deliberate stub. Thronebound ships Windows NSIS and portable builds only, so the Squirrel.Windows packager (and its electron-winstaller install script and old rimraf/glob/temp dependencies) is not installed. See README, 'Dependencies'.",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true
+}

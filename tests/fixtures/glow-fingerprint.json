@@ -1,0 +1,291 @@
+{
+  "calm": {
+    "frameClass": "urgency-calm",
+    "frameVars": {
+      "--rgb": "224, 53, 63",
+      "--alpha": "0.1",
+      "--blur": "6px",
+      "--pulse-ms": "0ms",
+      "--pulse-low": "1",
+      "--opacity": "0.92"
+    },
+    "frame": {
+      "opacity": "0.92"
+    },
+    "widget": {
+      "border-top-color": "rgba(224, 53, 63, 0.21)",
+      "border-top-width": "1px",
+      "box-shadow": "rgba(224, 53, 63, 0.1) 0px 0px 6px 0px, rgba(224, 53, 63, 0.035) 0px 0px 8.4px 0px inset",
+      "border-radius": "10px"
+    },
+    "glowLayer": {
+      "box-shadow": "rgba(224, 53, 63, 0.055) 0px 0px 6.6px 0px inset",
+      "animation-name": "none",
+      "animation-duration": "0s",
+      "animation-iteration-count": "1",
+      "animation-timing-function": "ease",
+      "border-radius": "10px"
+    },
+    "digits": {
+      "text-shadow": "rgba(224, 53, 63, 0.2) 0px 0px 5.4px"
+    },
+    "timesup": null
+  },
+  "week": {
+    "frameClass": "urgency-week",
+    "frameVars": {
+      "--rgb": "224, 53, 63",
+      "--alpha": "0.22",
+      "--blur": "10px",
+      "--pulse-ms": "0ms",
+      "--pulse-low": "1",
+      "--opacity": "0.92"
+    },
+    "frame": {
+      "opacity": "0.92"
+    },
+    "widget": {
+      "border-top-color": "rgba(224, 53, 63, 0.318)",
+      "border-top-width": "1px",
+      "box-shadow": "rgba(224, 53, 63, 0.22) 0px 0px 10px 0px, rgba(224, 53, 63, 0.08) 0px 0px 14px 0px inset",
+      "border-radius": "10px"
+    },
+    "glowLayer": {
+      "box-shadow": "rgba(224, 53, 63, 0.12) 0px 0px 11px 0px inset",
+      "animation-name": "none",
+      "animation-duration": "0s",
+      "animation-iteration-count": "1",
+      "animation-timing-function": "ease",
+      "border-radius": "10px"
+    },
+    "digits": {
+      "text-shadow": "rgba(224, 53, 63, 0.32) 0px 0px 9px"
+    },
+    "timesup": null
+  },
+  "day": {
+    "frameClass": "urgency-day",
+    "frameVars": {
+      "--rgb": "224, 53, 63",
+      "--alpha": "0.42",
+      "--blur": "16px",
+      "--pulse-ms": "0ms",
+      "--pulse-low": "1",
+      "--opacity": "0.92"
+    },
+    "frame": {
+      "opacity": "0.92"
+    },
+    "widget": {
+      "border-top-color": "rgba(224, 53, 63, 0.498)",
+      "border-top-width": "1px",
+      "box-shadow": "rgba(224, 53, 63, 0.42) 0px 0px 16px 0px, rgba(224, 53, 63, 0.145) 0px 0px 22.4px 0px inset",
+      "border-radius": "10px"
+    },
+    "glowLayer": {
+      "box-shadow": "rgba(224, 53, 63, 0.23) 0px 0px 17.6px 0px inset",
+      "animation-name": "none",
+      "animation-duration": "0s",
+      "animation-iteration-count": "1",
+      "animation-timing-function": "ease",
+      "border-radius": "10px"
+    },
+    "digits": {
+      "text-shadow": "rgba(224, 53, 63, 0.52) 0px 0px 14.4px"
+    },
+    "timesup": null
+  },
+  "hour": {
+    "frameClass": "pulse urgency-hour",
+    "frameVars": {
+      "--rgb": "224, 53, 63",
+      "--alpha": "0.58",
+      "--blur": "20px",
+      "--pulse-ms": "3600ms",
+      "--pulse-low": "0.65",
+      "--opacity": "0.92"
+    },
+    "frame": {
+      "opacity": "0.92"
+    },
+    "widget": {
+      "border-top-color": "rgba(224, 53, 63, 0.643)",
+      "border-top-width": "1px",
+      "box-shadow": "rgba(224, 53, 63, 0.58) 0px 0px 20px 0px, rgba(224, 53, 63, 0.204) 0px 0px 28px 0px inset",
+      "border-radius": "10px"
+    },
+    "glowLayer": {
+      "box-shadow": "rgba(224, 53, 63, 0.318) 0px 0px 22px 0px inset",
+      "animation-name": "pulse",
+      "animation-duration": "3.6s",
+      "animation-iteration-count": "infinite",
+      "animation-timing-function": "ease-in-out",
+      "border-radius": "10px"
+    },
+    "digits": {
+      "text-shadow": "rgba(224, 53, 63, 0.68) 0px 0px 18px"
+    },
+    "timesup": null
+  },
+  "critical": {
+    "frameClass": "pulse urgency-critical",
+    "frameVars": {
+      "--rgb": "224, 53, 63",
+      "--alpha": "0.75",
+      "--blur": "26px",
+      "--pulse-ms": "2000ms",
+      "--pulse-low": "0.55",
+      "--opacity": "0.92"
+    },
+    "frame": {
+      "opacity": "0.92"
+    },
+    "widget": {
+      "border-top-color": "rgba(224, 53, 63, 0.796)",
+      "border-top-width": "1px",
+      "box-shadow": "rgba(224, 53, 63, 0.75) 0px 0px 26px 0px, rgba(224, 53, 63, 0.263) 0px 0px 36.4px 0px inset",
+      "border-radius": "10px"
+    },
+    "glowLayer": {
+      "box-shadow": "rgba(224, 53, 63, 0.41) 0px 0px 28.6px 0px inset",
+      "animation-name": "pulse",
+      "animation-duration": "2s",
+      "animation-iteration-count": "infinite",
+      "animation-timing-function": "ease-in-out",
+      "border-radius": "10px"
+    },
+    "digits": {
+      "text-shadow": "rgba(224, 53, 63, 0.85) 0px 0px 23.4px"
+    },
+    "timesup": null
+  },
+  "expired": {
+    "frameClass": "urgency-expired",
+    "frameVars": {
+      "--rgb": "224, 53, 63",
+      "--alpha": "0.8",
+      "--blur": "22px",
+      "--pulse-ms": "0ms",
+      "--pulse-low": "1",
+      "--opacity": "0.92"
+    },
+    "frame": {
+      "opacity": "0.92"
+    },
+    "widget": {
+      "border-top-color": "rgba(224, 53, 63, 0.84)",
+      "border-top-width": "1px",
+      "box-shadow": "rgba(224, 53, 63, 0.8) 0px 0px 22px 0px, rgba(224, 53, 63, 0.28) 0px 0px 30.8px 0px inset",
+      "border-radius": "10px"
+    },
+    "glowLayer": {
+      "box-shadow": "rgba(224, 53, 63, 0.44) 0px 0px 24.2px 0px inset",
+      "animation-name": "none",
+      "animation-duration": "0s",
+      "animation-iteration-count": "1",
+      "animation-timing-function": "ease",
+      "border-radius": "10px"
+    },
+    "digits": null,
+    "timesup": {
+      "text-shadow": "rgba(224, 53, 63, 0.9) 0px 0px 22px",
+      "color": "rgb(242, 215, 210)"
+    }
+  },
+  "hour-strong-blue-still": {
+    "frameClass": "urgency-hour",
+    "frameVars": {
+      "--rgb": "51, 102, 255",
+      "--alpha": "0.967",
+      "--blur": "30px",
+      "--pulse-ms": "3600ms",
+      "--pulse-low": "1",
+      "--opacity": "0.92"
+    },
+    "frame": {
+      "opacity": "0.92"
+    },
+    "widget": {
+      "border-top-color": "rgba(51, 102, 255, 0.992)",
+      "border-top-width": "1px",
+      "box-shadow": "rgba(51, 102, 255, 0.97) 0px 0px 30px 0px, rgba(51, 102, 255, 0.337) 0px 0px 42px 0px inset",
+      "border-radius": "10px"
+    },
+    "glowLayer": {
+      "box-shadow": "rgba(51, 102, 255, 0.533) 0px 0px 33px 0px inset",
+      "animation-name": "none",
+      "animation-duration": "0s",
+      "animation-iteration-count": "1",
+      "animation-timing-function": "ease",
+      "border-radius": "10px"
+    },
+    "digits": {
+      "text-shadow": "rgb(51, 102, 255) 0px 0px 27px"
+    },
+    "timesup": null
+  },
+  "day-off": {
+    "frameClass": "urgency-day",
+    "frameVars": {
+      "--rgb": "51, 102, 255",
+      "--alpha": "0",
+      "--blur": "6px",
+      "--pulse-ms": "0ms",
+      "--pulse-low": "1",
+      "--opacity": "0.92"
+    },
+    "frame": {
+      "opacity": "0.92"
+    },
+    "widget": {
+      "border-top-color": "rgba(51, 102, 255, 0.12)",
+      "border-top-width": "1px",
+      "box-shadow": "rgba(51, 102, 255, 0) 0px 0px 6px 0px, rgba(51, 102, 255, 0) 0px 0px 8.4px 0px inset",
+      "border-radius": "10px"
+    },
+    "glowLayer": {
+      "box-shadow": "rgba(51, 102, 255, 0) 0px 0px 6.6px 0px inset",
+      "animation-name": "none",
+      "animation-duration": "0s",
+      "animation-iteration-count": "1",
+      "animation-timing-function": "ease",
+      "border-radius": "10px"
+    },
+    "digits": {
+      "text-shadow": "rgba(51, 102, 255, 0.1) 0px 0px 5.4px"
+    },
+    "timesup": null
+  },
+  "critical-reduced-motion": {
+    "frameClass": "pulse urgency-critical",
+    "frameVars": {
+      "--rgb": "224, 53, 63",
+      "--alpha": "0.75",
+      "--blur": "26px",
+      "--pulse-ms": "2000ms",
+      "--pulse-low": "0.55",
+      "--opacity": "0.92"
+    },
+    "frame": {
+      "opacity": "0.92"
+    },
+    "widget": {
+      "border-top-color": "rgba(224, 53, 63, 0.796)",
+      "border-top-width": "1px",
+      "box-shadow": "rgba(224, 53, 63, 0.75) 0px 0px 26px 0px, rgba(224, 53, 63, 0.263) 0px 0px 36.4px 0px inset",
+      "border-radius": "10px"
+    },
+    "glowLayer": {
+      "box-shadow": "rgba(224, 53, 63, 0.41) 0px 0px 28.6px 0px inset",
+      "animation-name": "none",
+      "animation-duration": "0s",
+      "animation-iteration-count": "1",
+      "animation-timing-function": "ease",
+      "border-radius": "10px"
+    },
+    "digits": {
+      "text-shadow": "rgba(224, 53, 63, 0.85) 0px 0px 23.4px"
+    },
+    "timesup": null
+  }
+}

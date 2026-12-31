@@ -1,0 +1,47 @@
+{
+  "name": "thronebound",
+  "productName": "Thronebound",
+  "version": "0.6.0",
+  "description": "A deadline-driven productivity system with a living fantasy world around it.",
+  "author": "Zero",
+  "private": true,
+  "main": "dist/main/index.js",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build:main && npm run build:renderer",
+    "build:main": "tsc -p tsconfig.main.json",
+    "build:renderer": "vite build",
+    "typecheck": "tsc -p tsconfig.main.json --noEmit && tsc -p tsconfig.renderer.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "start": "electron .",
+    "dist:win": "npm run build && electron-builder --win --x64",
+    "dist:dir": "npm run build && electron-builder --dir",
+    "selftest": "npm run build && node scripts/selftest.mjs",
+    "icons": "python3 scripts/make-icons.py"
+  },
+  "devDependencies": {
+    "@fontsource-variable/cinzel": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "electron-builder-squirrel-windows": "file:tools/stubs/electron-builder-squirrel-windows",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "overrides": {
+    "electron-builder-squirrel-windows": "$electron-builder-squirrel-windows",
+    "tar": "^8.1.10",
+    "semver": "^7.8.6"
+  }
+}

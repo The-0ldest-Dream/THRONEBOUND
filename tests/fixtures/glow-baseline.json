@@ -1,0 +1,206 @@
+{
+  "glowFor": [
+    [
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0.1,
+        "blurPx": 6,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0.22,
+        "blurPx": 10,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0.42,
+        "blurPx": 16,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0.58,
+        "blurPx": 20,
+        "pulse": true,
+        "pulsePeriodMs": 3600,
+        "pulseDepth": 0.35
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0.75,
+        "blurPx": 26,
+        "pulse": true,
+        "pulsePeriodMs": 2000,
+        "pulseDepth": 0.45
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0.8,
+        "blurPx": 22,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      }
+    ],
+    [
+      {
+        "rgb": "51, 102, 255",
+        "alpha": 0.167,
+        "blurPx": 9,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "51, 102, 255",
+        "alpha": 0.367,
+        "blurPx": 15,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "51, 102, 255",
+        "alpha": 0.7,
+        "blurPx": 24,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "51, 102, 255",
+        "alpha": 0.967,
+        "blurPx": 30,
+        "pulse": true,
+        "pulsePeriodMs": 3600,
+        "pulseDepth": 0.35
+      },
+      {
+        "rgb": "51, 102, 255",
+        "alpha": 1,
+        "blurPx": 39,
+        "pulse": true,
+        "pulsePeriodMs": 2000,
+        "pulseDepth": 0.45
+      },
+      {
+        "rgb": "51, 102, 255",
+        "alpha": 1,
+        "blurPx": 33,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      }
+    ],
+    [
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0,
+        "blurPx": 2,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0,
+        "blurPx": 4,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0,
+        "blurPx": 6,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0,
+        "blurPx": 8,
+        "pulse": false,
+        "pulsePeriodMs": 3600,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0,
+        "blurPx": 10,
+        "pulse": false,
+        "pulsePeriodMs": 2000,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0,
+        "blurPx": 9,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      }
+    ],
+    [
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0.058,
+        "blurPx": 4,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0.128,
+        "blurPx": 6,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0.245,
+        "blurPx": 9,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0.338,
+        "blurPx": 12,
+        "pulse": false,
+        "pulsePeriodMs": 3600,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0.438,
+        "blurPx": 15,
+        "pulse": false,
+        "pulsePeriodMs": 2000,
+        "pulseDepth": 0
+      },
+      {
+        "rgb": "224, 53, 63",
+        "alpha": 0.467,
+        "blurPx": 13,
+        "pulse": false,
+        "pulsePeriodMs": 0,
+        "pulseDepth": 0
+      }
+    ]
+  ],
+  "urgencyTsSha256": "cb7aed201a6518a1e55e9c18c9c1a5fc4ca68a8b5e2651a72e90a10b364517b4",
+  "glowCssSha256": "383577dadfcba87ea9ad089bbad3bd20b9c7ddcab21f679b7b0cb2751dee8689"
+}
